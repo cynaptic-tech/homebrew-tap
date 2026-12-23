@@ -1,6 +1,6 @@
 cask "brink-terminal-helper" do
-  version "0.1.0,3"
-  sha256 "74e09b1a2bbef10608454c45bf1585da902ccee57b7a01baaf999c10f1590bec"
+  version "0.2.0,6"
+  sha256 "50366635d59dd5d8ee80af3acfb0142051cfa3717782c7421e5afbfa32a32860"
 
   url "https://www.brinkbar.com/downloads/Brink-Terminal-Helper-#{version.csv.first}-#{version.csv.second}.zip"
   name "Brink Terminal Helper"
