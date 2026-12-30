@@ -1,10 +1,10 @@
 cask "brink" do
-  version "0.3.0,7"
-  sha256 "fd5afbf84307d8ebf87a5724026200381064fc07f26af9d1fe1757241a2a8813"
+  version "1.0.0,11"
+  sha256 "56bf67b4fa0d80f4f488ddec12e63e7273a7e55224ba4f1fedb8f242ef54b0f7"
 
   url "https://www.brinkbar.com/download/Brink-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Brink"
-  desc "Notes and task lists in a panel at the edge of the screen"
+  desc "Utility bar for notes, tasks and small tools at the edge of the screen"
   homepage "https://www.brinkbar.com/"
 
   livecheck do
